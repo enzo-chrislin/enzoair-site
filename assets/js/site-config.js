@@ -8,11 +8,11 @@ window.ENZO_CONFIG = {
   fullTitle: 'enzoair',
   tagline: '專業的規劃 ＋ 正確的設備 ＝ 有感的整廠降溫解決方案',
   email: 'sales@enzo.com.tw',
-  phone: '（待補上聯絡電話）',
-  phoneHref: '', // 填入電話後可改為 'tel:+886-x-xxxx-xxxx'
+  phone: '04-2253-5655',
+  phoneHref: 'tel:+886-4-2253-5655',
   lineId: '（待補上官方 LINE ID）',
   lineUrl: '', // 填入 LINE 官方帳號連結，例如 'https://line.me/ti/p/@yourid'
-  address: '（待補上台灣服務據點地址）',
+  address: '407-台中市西屯區市政北二路282號21F',
   serviceArea: '全台到廠勘查規劃・專案技術支援',
   serviceHours: '週一至週五 08:30 – 17:30',
   web3formsKey: '93a37ca2-1398-43af-99b0-cfa69783ec1f',
