@@ -11,7 +11,7 @@
 - `product-exhaust.html` — 負壓排風機、FRP 喇叭扇與屋頂抽風／風管工程規格詳頁
 - `product-cooling.html` — 環保冷風機、蜂巢水簾與智能溫濕度聯動環控規格詳頁
 - `tech.html` — 技術資訊指南、換氣量（CMH）互動試算器與常見問題 FAQ
-- `contact.html` — 免費現場評估與 Web3Forms 線上諮詢表單（支援由試算器與產品頁自動帶入洽詢內容）
+- `contact.html` — 線上諮詢與 Web3Forms 表單（支援由試算器與產品頁自動帶入洽詢內容）
 
 ## 快速更新聯絡資訊（電話／LINE／地址）
 只需編輯 `assets/js/site-config.js`，即可一次同步更新全站所有頁面的聯絡電話、LINE 官方帳號、地址、信箱與表單設定。
