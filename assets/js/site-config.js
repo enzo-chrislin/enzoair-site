@@ -13,6 +13,6 @@ window.ENZO_CONFIG = {
   address: '407-台中市西屯區市政北二路282號21F',
   serviceArea: '全台到廠勘查規劃・專案技術支援',
   serviceHours: '週一至週五 08:30 – 17:30',
-  web3formsKey: '93a37ca2-1398-43af-99b0-cfa69783ec1f',
+  web3formsKey: '22859282-480f-4564-b186-bfbf71c9f9bb',
   copyrightYear: '2026'
 };
