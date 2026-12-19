@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>福站節能科技 | 整廠通風與節能降溫解決方案</title>
+  <meta name="description" content="福站節能科技專注於傳統產業工廠、科技半導體相關產業廠房與挑高倉儲物流的整廠通風、氣流循環與節能降溫規劃。專業的規劃＋正確的產品＝有效果的解決方案。" />
+  <meta property="og:title" content="福站節能科技 | 傳產工廠、科技半導體與倉儲整廠通風節能方案" />
+  <meta property="og:description" content="專為傳統產業工廠、科技半導體相關產業與倉儲物流打造的高效整廠通風降溫規劃，以專業規劃搭配正確設備，實現舒適、穩定與節能的作業環境。" />
+  <meta property="og:url" content="https://fuzhan-tech.com/" />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://fuzhan-tech.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('fuzhan-theme');
+        var theme = (saved === 'dark' || saved === 'light')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+
+    :root {
+      --primary: #1B3B45;
+      --primary-light: #28525F;
+      --accent: #2FA4A9;
+      --accent-hover: #24888C;
+      --bg-light: #F4F7F8;
+      --bg-white: #FFFFFF;
+      --text-dark: #1E293B;
+      --text-muted: #526371;
+      --border: #DCE5E8;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(27, 59, 69, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-dark);
+      background-color: var(--bg-white);
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header & Navigation */
+    header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: rgba(27, 59, 69, 0.96);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.25rem; letter-spacing: 0.04em; }
+    .brand-logo {
+      width: 38px; height: 38px; border-radius: 8px;
+      background: linear-gradient(135deg, #4CC9F0 0%, #2FA4A9 50%, #52B788 100%);
+      display: grid; place-items: center; font-weight: 900; font-size: 1rem; color: #0F252C;
+      transform: rotate(45deg);
+    }
+    .brand-logo span { transform: rotate(-45deg); }
+    .nav-links { display: flex; align-items: center; gap: 28px; font-size: 0.96rem; font-weight: 500; }
+    .nav-links a { position: relative; padding: 6px 0; transition: color 0.2s; }
+    .nav-links a:hover { color: #7CE0E3; }
+    .nav-cta { background: var(--accent); color: #fff !important; padding: 8px 18px !important; border-radius: 6px; transition: background 0.2s !important; }
+    .nav-cta:hover { background: var(--accent-hover); }
+    .menu-toggle { display: none; background: none; border: none; color: #fff; font-size: 1.7rem; cursor: pointer; }
+
+    /* Nav Dropdown */
+    .nav-dropdown { position: relative; }
+    .nav-dropdown-menu {
+      display: none; position: absolute; top: 100%; left: 0; min-width: 210px;
+      background: #1B3B45; border-radius: 8px; padding: 8px 0;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2); z-index: 1001;
+    }
+    .nav-dropdown-menu a { display: block; padding: 10px 18px; font-size: 0.92rem; color: #fff; white-space: nowrap; }
+    .nav-dropdown-menu a:hover { background: rgba(47, 164, 169, 0.25); color: #7CE0E3; }
+    .nav-dropdown:hover .nav-dropdown-menu,
+    .nav-dropdown:focus-within .nav-dropdown-menu { display: block; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 28px; border-radius: 8px; font-weight: 700; font-size: 1rem;
+      transition: all 0.2s ease; cursor: pointer; border: none;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.65); }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.12); }
+    .btn-sm { padding: 8px 18px; font-size: 0.9rem; }
+
+    /* Footer */
+    footer { background: #132A31; color: #D2E2E7; padding: 56px 0 28px; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 32px; margin-bottom: 36px; }
+    .footer-brand { color: #fff; font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; }
+    footer h4 { color: #fff; font-size: 1rem; margin-bottom: 14px; }
+    footer li { margin-bottom: 8px; font-size: 0.92rem; }
+    footer a:hover { color: #7CE0E3; }
+    .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 20px; text-align: center; font-size: 0.86rem; color: #9FB5BC; }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .nav-links {
+        position: fixed; top: 76px; left: 0; width: 100%; background: var(--primary);
+        flex-direction: column; padding: 24px 0; gap: 18px; display: none;
+      }
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: block; }
+      .nav-dropdown-menu { position: static; box-shadow: none; background: rgba(0, 0, 0, 0.15); padding: 4px 0; text-align: center; }
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative; min-height: 88vh; display: flex; align-items: center; padding-top: 76px;
+      background:
+        linear-gradient(120deg, rgba(16, 40, 48, 0.90) 0%, rgba(27, 59, 69, 0.78) 55%, rgba(27, 59, 69, 0.85) 100%),
+        radial-gradient(circle at 20% 30%, rgba(47, 164, 169, 0.35), transparent 55%),
+        radial-gradient(circle at 80% 70%, rgba(82, 183, 136, 0.28), transparent 50%),
+        #16333C;
+      color: #fff; overflow: hidden;
+    }
+    .hero-grid {
+      position: absolute; inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px; pointer-events: none;
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 820px; padding: 64px 0; }
+    .hero-badge {
+      display: inline-block; background: rgba(47, 164, 169, 0.22); border: 1px solid rgba(124, 224, 227, 0.45);
+      color: #B6F2F4; padding: 6px 16px; border-radius: 999px; font-size: 0.9rem; font-weight: 500; margin-bottom: 24px;
+    }
+    .hero h1 { font-size: clamp(1.9rem, 4vw, 3rem); font-weight: 900; line-height: 1.35; margin-bottom: 18px; letter-spacing: 0.02em; }
+    .hero-formula { font-size: clamp(1.2rem, 2.2vw, 1.55rem); font-weight: 700; color: #7CE0E3; margin-bottom: 20px; }
+    .hero p { font-size: 1.08rem; color: #E2ECEF; margin-bottom: 36px; max-width: 680px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 16px; }
+
+    /* Sections */
+    section { padding: 88px 0; }
+    .section-alt { background: var(--bg-light); }
+    .section-head { text-align: center; max-width: 720px; margin: 0 auto 52px; }
+    .section-tag { display: inline-block; color: var(--accent); font-weight: 700; font-size: 0.88rem; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 8px; }
+    .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--primary); margin-bottom: 12px; }
+    .section-head p { color: var(--text-muted); font-size: 1rem; }
+
+    /* About & Metrics */
+    .about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
+    .about-text h3 { font-size: 1.5rem; color: var(--primary); margin-bottom: 16px; }
+    .about-text p { color: var(--text-muted); margin-bottom: 16px; }
+    .metrics-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .metric-card { background: var(--bg-light); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; text-align: center; }
+    .metric-card strong { display: block; font-size: 1.85rem; color: var(--primary); margin-bottom: 6px; }
+    .metric-card span { font-size: 0.92rem; color: var(--text-muted); }
+
+    /* Application Cards */
+    .cards-grid-5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
+    .card { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 22px; box-shadow: var(--shadow); transition: transform 0.2s, border-color 0.2s; }
+    .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .card-icon { width: 48px; height: 48px; border-radius: 10px; background: rgba(47, 164, 169, 0.12); color: var(--primary); display: grid; place-items: center; font-size: 1.4rem; margin-bottom: 16px; }
+    .card h3 { font-size: 1.15rem; color: var(--primary); margin-bottom: 10px; }
+    .card p { font-size: 0.94rem; color: var(--text-muted); }
+
+    /* Steps */
+    .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px; }
+    .step-card { background: var(--bg-white); border-top: 4px solid var(--accent); border-radius: var(--radius); padding: 28px 24px; box-shadow: var(--shadow); }
+    .step-num { font-size: 0.88rem; font-weight: 900; color: var(--accent); letter-spacing: 0.08em; margin-bottom: 8px; }
+    .step-card h3 { color: var(--primary); margin-bottom: 10px; font-size: 1.15rem; }
+    .step-card p { color: var(--text-muted); font-size: 0.94rem; }
+
+    /* Product Filter & Cards */
+    .filter-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 36px; }
+    .filter-btn { padding: 8px 20px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-white); color: var(--text-dark); font-size: 0.94rem; font-weight: 500; cursor: pointer; transition: all 0.2s; }
+    .filter-btn.active, .filter-btn:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 24px; }
+    .product-card {
+      background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .product-card:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .product-thumb { height: 150px; background: linear-gradient(135deg, #1B3B45 0%, #2FA4A9 100%); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; font-weight: 700; letter-spacing: 0.05em; }
+    .product-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+    .product-tag { display: inline-block; align-self: flex-start; font-size: 0.78rem; font-weight: 700; color: var(--accent); background: rgba(47, 164, 169, 0.12); padding: 3px 10px; border-radius: 4px; margin-bottom: 10px; }
+    .product-body h3 { font-size: 1.12rem; color: var(--primary); margin-bottom: 8px; }
+    .product-body p { font-size: 0.92rem; color: var(--text-muted); margin-bottom: 18px; flex: 1; }
+    .product-link { color: var(--accent); font-weight: 700; font-size: 0.92rem; display: inline-flex; align-items: center; gap: 4px; }
+    .product-link:hover { color: var(--primary); }
+
+    /* Contact Form */
+    .contact-wrap { display: grid; grid-template-columns: 1fr 1.35fr; gap: 44px; align-items: start; }
+    .contact-info-box { background: var(--primary); color: #fff; border-radius: var(--radius); padding: 36px 30px; }
+    .contact-info-box h3 { font-size: 1.4rem; margin-bottom: 14px; }
+    .contact-info-box p { color: #D2E2E7; margin-bottom: 24px; font-size: 0.96rem; }
+    .info-item { margin-bottom: 18px; font-size: 0.96rem; }
+    .info-item strong { display: block; color: #7CE0E3; font-size: 0.85rem; margin-bottom: 2px; }
+    .form-box { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius); padding: 36px; box-shadow: var(--shadow); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label { display: block; font-size: 0.92rem; font-weight: 700; color: var(--primary); margin-bottom: 6px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 11px 14px; border: 1px solid var(--border); border-radius: 8px;
+      font-family: inherit; font-size: 0.96rem; color: var(--text-dark); transition: border-color 0.2s;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--accent); }
+    .form-note { font-size: 0.85rem; color: var(--text-muted); margin-top: 10px; }
+
+    @media (max-width: 900px) {
+      .about-grid, .contact-wrap { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <div class="brand-logo"><span>FZ</span></div>
+        <span>福站節能科技</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">首頁</a>
+        <a href="about.html">關於我們</a>
+        <a href="applications.html">應用場域</a>
+        <a href="solutions.html">解決方案</a>
+        <div class="nav-dropdown">
+          <a href="products.html">產品系列 ▾</a>
+          <div class="nav-dropdown-menu">
+            <a href="product-hvls.html">HVLS 工業大吊扇</a>
+            <a href="product-exhaust.html">高效能負壓排風機</a>
+            <a href="product-cooling.html">環保冷風機與水簾系統</a>
+            <a href="product-control.html">智能溫濕度聯動控制箱</a>
+          </div>
+        </div>
+        <a href="contact-us.html">聯絡我們</a>
+        <a href="contact.html" class="nav-cta">線上諮詢</a>
+      </nav>
+      <div class="header-controls">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換為夜晚模式" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+          <span class="theme-toggle-label">夜晚</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-grid"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">傳產工廠・科技半導體・倉儲整廠通風專家｜fuzhan-tech.com</div>
+      <h1>專為傳產工廠、科技半導體與倉儲<br />打造的整廠通風節能降溫方案</h1>
+      <div class="hero-formula">專業的規劃 ＋ 正確的產品 ＝ 有效果的解決方案</div>
+      <p>無論是傳統製造業工廠車間、科技與半導體相關產業廠房，或是挑高倉儲物流中心，針對高熱負載、悶熱油煙、溫濕度穩定與節能降耗等需求，我們皆能憑藉多年實務經驗，依樓高、熱源與動線量身配置，打造高效、舒適且省電的作業環境。</p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary">免費廠房現場評估 / 線上諮詢</a>
+        <a href="solutions.html" class="btn btn-outline">了解整廠通風解決方案</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="section-tag">ABOUT US</span>
+        <h3>以豐富實務經驗，打造高效率節能環境</h3>
+        <p>福站節能科技專注於大型空間通風、換氣與降溫系統規劃。我們深知不同產業與場域在熱源分佈、濕度條件、建築高度與人員作業動線上皆有差異，因此堅持「先規劃、再選品」。</p>
+        <p>從前期氣流評估、設備配置到完工後的運轉測試，我們致力於以合理的建置與電費成本，為客戶創造舒適、安全且具節能效益的作業與活動空間。</p>
+        <a href="about.html" class="btn btn-primary btn-sm" style="margin-top: 8px;">深入了解我們 →</a>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric-card"><strong>5 大</strong><span>核心應用場域經驗</span></div>
+        <div class="metric-card"><strong>客製化</strong><span>依案件條件量身規劃</span></div>
+        <div class="metric-card"><strong>整廠級</strong><span>通風與降溫系統整合</span></div>
+        <div class="metric-card"><strong>節能導向</strong><span>降低長期空調與能耗支出</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Applications Section -->
+  <section id="applications" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">APPLICATIONS</span>
+        <h2>多元應用場域</h2>
+        <p>針對不同空間結構與溫濕度需求，提供對應的通風換氣與節能降溫策略。</p>
+      </div>
+      <div class="cards-grid-5">
+        <div class="card"><div class="card-icon">🏭</div><h3>工廠車間</h3><p>排除機台廢熱與悶熱油煙，改善產線人員工作舒適度，提升生產穩定性。</p></div>
+        <div class="card"><div class="card-icon">📦</div><h3>倉儲物流</h3><p>強化挑高大空間空氣循環，減少熱空氣滯留與地面反潮現象。</p></div>
+        <div class="card"><div class="card-icon">🌿</div><h3>溫室農業</h3><p>維持均勻氣流與適當溫濕度，促進作物健康生長並減少病蟲害風險。</p></div>
+        <div class="card"><div class="card-icon">🐄</div><h3>畜牧場域</h3><p>加速氨氣與異味排出，降低夏季熱緊迫影響，維持場舍乾爽通風。</p></div>
+        <div class="card"><div class="card-icon">🎪</div><h3>活動會場</h3><p>提供低噪音、大面積覆蓋的舒適微風循環，適合展覽館與戶外大型活動。</p></div>
+      </div>
+      <div style="text-align: center; margin-top: 36px;">
+        <a href="applications.html" class="btn btn-primary">查看完整應用場域介紹 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions Section -->
+  <section id="solutions">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">SOLUTIONS</span>
+        <h2>整廠通風解決方案與服務流程</h2>
+        <p>從現況勘查到系統落地，四個步驟確保每一分預算都發揮實際效益。</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card"><div class="step-num">STEP 01</div><h3>現況勘查與需求訪談</h3><p>了解廠房面積、樓高、屋頂材質、熱源位置、門窗開口與預算考量。</p></div>
+        <div class="step-card"><div class="step-num">STEP 02</div><h3>氣流與設備配置規劃</h3><p>依據換氣次數與風速覆蓋需求，設計最適合的產品組合與安裝點位。</p></div>
+        <div class="step-card"><div class="step-num">STEP 03</div><h3>專業施工與系統整合</h3><p>落實安全吊掛與電力配置，必要時整合智能溫控與定時啟停系統。</p></div>
+        <div class="step-card"><div class="step-num">STEP 04</div><h3>效能驗收與後續服務</h3><p>完成運轉測試與操作說明，並提供後續保養建議與技術支援。</p></div>
+      </div>
+      <div style="text-align: center; margin-top: 36px;">
+        <a href="solutions.html" class="btn btn-primary">查看完整解決方案與場域配置 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">PRODUCTS</span>
+        <h2>產品系列</h2>
+        <p>點擊各產品卡片即可進入獨立詳細介紹頁面。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">全部產品</button>
+        <button class="filter-btn" data-filter="hvls">工業大吊扇</button>
+        <button class="filter-btn" data-filter="exhaust">負壓排風扇</button>
+        <button class="filter-btn" data-filter="cooling">蒸發式冷氣機 / 水簾</button>
+        <button class="filter-btn" data-filter="control">智能控制</button>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <a href="product-hvls.html" class="product-card" data-category="hvls">
+          <div class="product-thumb">HVLS 大吊扇系列</div>
+          <div class="product-body">
+            <span class="product-tag">工業大吊扇</span>
+            <h3>超大直徑節能吊扇</h3>
+            <p>專為挑高廠房、倉儲與會場設計，以低轉速推動大面積自然微風，顯著降低體感溫度。</p>
+            <span class="product-link">查看詳細介紹 →</span>
+          </div>
+        </a>
+        <a href="product-exhaust.html" class="product-card" data-category="exhaust">
+          <div class="product-thumb">EXHAUST 負壓風機</div>
+          <div class="product-body">
+            <span class="product-tag">負壓排風扇</span>
+            <h3>高效能負壓排風機</h3>
+            <p>大風量快速抽出室內熱氣、粉塵與異味，適用於工廠車間、溫室與畜牧場域。</p>
+            <span class="product-link">查看詳細介紹 →</span>
+          </div>
+        </a>
+        <a href="product-cooling.html" class="product-card" data-category="cooling">
+          <div class="product-thumb">COOLING 節能降溫</div>
+          <div class="product-body">
+            <span class="product-tag">蒸發式冷氣機 / 水簾</span>
+            <h3>環保冷風機與水簾系統</h3>
+            <p>結合自然蒸發原理，以遠低於傳統空調的耗電量提供涼爽新鮮空氣，特別適合半開放空間。</p>
+            <span class="product-link">查看詳細介紹 →</span>
+          </div>
+        </a>
+        <a href="product-control.html" class="product-card" data-category="control">
+          <div class="product-thumb">SMART 智能環控</div>
+          <div class="product-body">
+            <span class="product-tag">智能控制</span>
+            <h3>溫濕度聯動控制箱</h3>
+            <p>支援自動感測溫濕度並調節風扇轉速與水簾啟停，進一步節省人力管理與電力成本。</p>
+            <span class="product-link">查看詳細介紹 →</span>
+          </div>
+        </a>
+      </div>
+      <div style="text-align: center; margin-top: 36px;">
+        <a href="products.html" class="btn btn-primary">進入完整產品系列總覽 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">ONLINE INQUIRY</span>
+        <h2>線上諮詢</h2>
+        <p>告訴我們您的場域類型與需求，我們將儘快安排專人與您聯繫。</p>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-info-box">
+          <h3>聯絡福站節能科技</h3>
+          <p>無論是新建廠房規劃、既有空間悶熱改善，或設備選型評估，歡迎透過右側表單或以下方式聯繫我們。</p>
+          <div class="info-item"><strong>官方網站</strong>https://fuzhan-tech.com/</div>
+          <div class="info-item"><strong>聯絡信箱</strong>sales@enzo.com.tw</div>
+          <div class="info-item"><strong>上海聯絡電話</strong>+86-135-2246-7913</div>
+          <div class="info-item"><strong>上海地址</strong>上海松江區倉軒路211弄15號102室</div>
+          <div class="info-item"><strong>服務項目</strong>整廠通風解決方案 / 線上諮詢</div>
+        </div>
+
+        <div class="form-box">
+          <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="93a37ca2-1398-43af-99b0-cfa69783ec1f" />
+            <input type="hidden" name="subject" value="【福站節能科技官網】收到新的線上諮詢" />
+            <input type="hidden" name="from_name" value="福站節能科技官網表單" />
+            <input type="hidden" name="redirect" value="https://fuzhan-tech.com/" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">姓名 *</label>
+                <input type="text" id="name" name="姓名" placeholder="請輸入您的姓名" required />
+              </div>
+              <div class="form-group">
+                <label for="company">公司 / 單位名稱</label>
+                <input type="text" id="company" name="公司名稱" placeholder="請輸入公司或場域單位" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">聯絡電話 *</label>
+                <input type="tel" id="phone" name="聯絡電話" placeholder="請輸入手機或市話" required />
+              </div>
+              <div class="form-group">
+                <label for="email">電子信箱 *</label>
+                <input type="email" id="email" name="電子信箱" placeholder="example@company.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="area">應用場域類型</label>
+              <select id="area" name="應用場域">
+                <option value="工廠車間">工廠車間</option>
+                <option value="倉儲物流">倉儲物流</option>
+                <option value="溫室農業">溫室農業</option>
+                <option value="畜牧場域">畜牧場域</option>
+                <option value="活動會場">活動會場</option>
+                <option value="其他">其他</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="solution">需求解決方案</label>
+              <select id="solution" name="需求解決方案">
+                <option value="整廠通風解決方案">整廠通風解決方案</option>
+                <option value="降溫與空氣循環規劃">降溫與空氣循環規劃</option>
+                <option value="排熱與換氣系統（負壓風機）">排熱與換氣系統（負壓風機）</option>
+                <option value="環保空調／水簾降溫系統">環保空調／水簾降溫系統</option>
+                <option value="智能溫濕度環控整合">智能溫濕度環控整合</option>
+                <option value="其他／需要專人現場評估">其他／需要專人現場評估</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">需求說明 *</label>
+              <textarea id="message" name="需求說明" rows="4" placeholder="請簡述您的空間坪數、樓高或目前遇到的通風降溫問題..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">送出線上諮詢</button>
+            <p class="form-note">※ 送出後表單內容將由系統自動轉寄通知專人，我們會儘快與您聯繫。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">福站節能科技</div>
+          <p style="font-size:0.92rem; line-height:1.7;">專業的規劃 ＋ 正確的產品 ＝ 有效果的解決方案。專注於工廠車間、倉儲、溫室、畜牧場域與活動會場的整廠通風節能規劃。</p>
+        </div>
+        <div>
+          <h4>產品系列</h4>
+          <ul>
+            <li><a href="product-hvls.html">HVLS 工業大吊扇</a></li>
+            <li><a href="product-exhaust.html">高效能負壓排風機</a></li>
+            <li><a href="product-cooling.html">環保冷風機與水簾系統</a></li>
+            <li><a href="product-control.html">智能溫濕度聯動控制箱</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>網站導覽</h4>
+          <ul>
+            <li><a href="about.html">關於我們</a></li>
+            <li><a href="applications.html">應用場域</a></li>
+            <li><a href="solutions.html">解決方案</a></li>
+            <li><a href="products.html">產品系列</a></li>
+            <li><a href="contact-us.html">聯絡我們</a></li>
+            <li><a href="contact.html">線上諮詢</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>聯絡我們</h4>
+          <ul>
+            <li>電話：+86-135-2246-7913</li>
+            <li>地址：上海松江區倉軒路211弄15號102室</li>
+            <li>信箱：sales@enzo.com.tw</li>
+            <li><a href="https://fuzhan-tech.com/">fuzhan-tech.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 福站節能科技 (fuzhan-tech.com). All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+      });
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+        });
+      });
+    }
+  </script>
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('.product-card');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+        productCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+  <script src="theme.js"></script>
+</body>
+</html>
