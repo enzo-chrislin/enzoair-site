@@ -1,10 +1,10 @@
-# 恩左科技 ENZO AIR 官方網站 (`enzoair-site`)
+# enzoair 官方網站 (`enzoair-site`)
 
 專為整廠通風、工業排熱與節能降溫打造的現代化多頁式靜態官網（支援 GitHub Pages 直接部署與日／夜模式切換）。
 
 ## 網站頁面結構
 - `index.html` — 品牌首頁（視覺主軸、六大產品快速篩選、六大應用場域、互動式換氣量試算器、四步驟服務流程與線上諮詢）
-- `about.html` — 關於恩左科技（品牌理念、四大核心價值與工程品質標準）
+- `about.html` — 關於 enzoair（品牌理念、四大核心價值與工程品質標準）
 - `solutions.html` — 整廠解決方案（四大複合設備配置、SVG 氣流原理圖解與效益比較表）
 - `products.html` — 產品中心總覽與選型快速對照表
 - `product-hvls.html` — HVLS 永磁工業大吊扇規格詳頁

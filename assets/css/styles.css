@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ENZO AIR 恩左科技 — Industrial Precision Design System
+   enzoair — Industrial Precision Design System
    Light-first clarity + Seamless Dark Mode (data-theme="dark")
    ========================================================================== */
 
@@ -177,18 +177,20 @@ button, input, select, textarea { font-family: inherit; }
   line-height: 1.15;
 }
 
-.brand-zh {
-  font-size: 1.12rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
+.brand-zh,
+.brand-wordmark {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
   color: #FFFFFF;
 }
 
-.brand-en {
-  font-family: var(--font-display);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
+.brand-en,
+.brand-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
   color: #6CE6F0;
 }
 

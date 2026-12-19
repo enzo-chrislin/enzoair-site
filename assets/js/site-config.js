@@ -1,11 +1,11 @@
 /**
- * 恩左科技 ENZO AIR — 全站聯絡資訊與表單集中設定檔
+ * enzoair — 全站聯絡資訊與表單集中設定檔
  * 之後只要修改此檔案中的電話、LINE、地址或信箱，全站所有頁面都會自動同步更新。
  */
 window.ENZO_CONFIG = {
-  brandName: '恩左科技',
-  brandEn: 'ENZO AIR',
-  fullTitle: '恩左科技 ENZO AIR',
+  brandName: 'enzoair',
+  brandEn: 'enzoair',
+  fullTitle: 'enzoair',
   tagline: '專業的規劃 ＋ 正確的設備 ＝ 有感的整廠降溫解決方案',
   email: 'sales@enzo.com.tw',
   phone: '（待補上聯絡電話）',
