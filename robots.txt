@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://enzo-chrislin.github.io/enzoair-site/sitemap.xml
