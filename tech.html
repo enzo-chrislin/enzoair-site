@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技術資訊與換氣量試算｜恩左科技 ENZO AIR</title>
+  <meta name="description" content="工業通風選型技術指南：廠房換氣量（CMH）互動試算器、排風扇選購要點、負壓水簾原理、屋頂排熱設計與常見問題 FAQ。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('enzo-theme');
+        if (saved === 'dark' || saved === 'light') document.documentElement.setAttribute('data-theme', saved);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="恩左科技 ENZO AIR 首頁">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+            <path d="M12 9.8C12 6.2 14.4 3.5 17.2 4.2C19.2 4.7 19.6 7.5 17.5 9.2C16.2 10.2 14.3 10.7 13.8 11" />
+            <path d="M13.9 13.1C17 14.9 18.2 18.3 16.2 20.1C14.7 21.4 12.2 20.4 11.7 17.8C11.5 16.2 11.8 14.5 11.9 14.1" />
+            <path d="M10.1 13.1C7 14.9 3.6 14.2 3.2 11.5C2.9 9.5 5.1 7.9 7.6 8.8C9.1 9.4 10.1 10.5 10.3 10.9" />
+          </svg>
+        </div>
+        <div class="brand-text"><span class="brand-zh">恩左科技</span><span class="brand-en">ENZO AIR</span></div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="主導覽列">
+        <a href="index.html">首頁</a>
+        <a href="about.html">關於我們</a>
+        <a href="solutions.html">解決方案</a>
+        <div class="nav-dropdown">
+          <a href="products.html" class="nav-dropdown-trigger">產品中心 ▾</a>
+          <div class="nav-dropdown-menu">
+            <a href="product-hvls.html"><strong>HVLS 永磁工業大吊扇</strong><span>挑高廠房・大面積微風循環</span></a>
+            <a href="product-exhaust.html"><strong>負壓排風機 / 喇叭扇 / 屋頂抽風</strong><span>FRP 抗腐蝕・SMC 風葉・大風量排熱</span></a>
+            <a href="product-cooling.html"><strong>環保冷風機・水簾・智能環控</strong><span>蒸發式降溫・溫濕度變頻聯動</span></a>
+            <a href="products.html"><strong>全部產品與選型總表 →</strong><span>六大系列規格比較與型錄索取</span></a>
+          </div>
+        </div>
+        <a href="tech.html" class="active">技術資訊</a>
+        <a href="contact.html">聯絡我們</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換為夜間模式" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">夜間</span>
+        </button>
+        <a href="contact.html" class="nav-cta nav-cta-desktop">免費現場評估</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="麵包屑導覽">
+          <a href="index.html">首頁</a><span class="sep">/</span><span>技術資訊</span>
+        </nav>
+        <h1>工業通風技術知識與換氣試算</h1>
+        <p>整理廠房換氣量計算基準、排風扇選購關鍵、水簾與屋頂排熱原理，協助廠務與採購團隊以工程數據做出正確決策。</p>
+      </div>
+    </section>
+
+    <!-- Technical Guides Tabs -->
+    <section>
+      <div class="container">
+        <div class="section-head left" data-reveal>
+          <span class="eyebrow">ENGINEERING GUIDES</span>
+          <h2>四大通風降溫實務指南</h2>
+          <p>點擊下方主題切換閱讀詳細工程要點。</p>
+        </div>
+
+        <div class="tech-tabs" role="tablist">
+          <button type="button" class="tech-tab-btn active" data-tab="guide-1">01. 如何選購高效率排風扇</button>
+          <button type="button" class="tech-tab-btn" data-tab="guide-2">02. 水簾降溫與進排氣原則</button>
+          <button type="button" class="tech-tab-btn" data-tab="guide-3">03. 屋頂排熱 vs. 牆面負壓</button>
+          <button type="button" class="tech-tab-btn" data-tab="guide-4">04. 挑高廠房破除熱分層</button>
+        </div>
+
+        <div class="tech-panel active" id="guide-1">
+          <h3>如何選購真正耐用且大風量的工業排風扇？</h3>
+          <p>市面工業排風扇外型相近，但實際抽風效率、噪音與使用壽命往往差距倍增。選購時建議從以下四個工程維度檢核：</p>
+          <ul class="check-list">
+            <li><strong>實測風量與靜壓表現：</strong>確認是否依據 AMCA 210 標準測試，特別在搭配水簾牆或長距離抽風時，靜壓不足的風扇風量會大幅衰減。</li>
+            <li><strong>風葉材質與動平衡校正：</strong>SMC 複合材料或高強度不鏽鋼成型風葉具備抗腐蝕、不變形特性，且須經精密動平衡校正以降低軸承磨損與共振噪音。</li>
+            <li><strong>結構支架與外殼耐候性：</strong>高濕度、化工油氣或畜牧氨氣場域建議優先採用 FRP 玻璃纖維喇叭扇與對稱強化馬達支架，避免傳統鐵架鏽蝕斷裂。</li>
+            <li><strong>馬達能效與直驅／皮帶維護成本：</strong>長時間連續運轉廠房建議評估高效率 IE3／永磁直驅機種，減少皮帶打滑與頻繁更換耗材之隱形成本。</li>
+          </ul>
+        </div>
+
+        <div class="tech-panel" id="guide-2">
+          <h3>負壓排風 ＋ 蜂巢水簾降溫系統的規劃關鍵</h3>
+          <p>水簾降溫利用水蒸發吸收空氣顯熱的物理原理，可在不使用壓縮機冷媒的前提下，將室外高溫空氣降溫 4–10°C。要讓系統發揮最佳效果，必須注意：</p>
+          <ul class="check-list">
+            <li><strong>進氣與排氣面積比例：</strong>水簾進風截面積需依總抽風量計算，使通過水簾之風速控制在約 1.5–2.2 m/s，過快會帶出水霧、過慢則降溫覆蓋不足。</li>
+            <li><strong>避免氣流短路：</strong>負壓排風機與水簾牆之間不可有未封閉的大面積側窗或大門，否則室外熱風會直接從近端被抽走，導致作業區無風無感。</li>
+            <li><strong>搭配濕度聯動控制：</strong>台灣夏季偶有午後雷陣雨造成高濕，透過溫濕度控制箱於濕度偏高時自動暫停水泵、僅維持純通風，可確保作業環境舒適不黏膩。</li>
+          </ul>
+        </div>
+
+        <div class="tech-panel" id="guide-3">
+          <h3>屋頂動力排熱 vs. 牆面負壓排風：該怎麼選？</h3>
+          <p>熱空氣因密度較低會自然上升並聚集在屋頂下方，形成高達 45–60°C 的「屋頂輻射熱層」。不同廠房格局對應的排熱策略不同：</p>
+          <ul class="check-list">
+            <li><strong>牆面負壓排風機適用時機：</strong>廠房四面有完整外牆可開孔、寬度適中（約 30–60 公尺內）且可規劃對側進氣或水簾牆，建置與後續保養最便利。</li>
+            <li><strong>屋頂動力抽風機適用時機：</strong>四周鄰接其他建築無法開側牆孔、廠房面積超大（中央區域距外牆過遠），或有強烈向上熱浮力之熔爐／熱壓／射出機台正上方。</li>
+            <li><strong>複合搭配建議：</strong>大跨距鐵皮廠房常採用「屋頂排熱抽出上層積熱 ＋ HVLS 大吊扇推動下層工作區氣流」，可同時降低屋頂輻射熱與提升人員體感舒適度。</li>
+          </ul>
+        </div>
+
+        <div class="tech-panel" id="guide-4">
+          <h3>挑高廠房單裝冷氣為何耗電又沒效？HVLS 的節能關鍵</h3>
+          <p>在 8–15 公尺高的倉儲與大型廠房內，傳統空調冷風沉積於局部或被屋頂熱層消耗，往往投入百萬冷氣費卻仍悶熱難耐。</p>
+          <ul class="check-list">
+            <li><strong>立體微風帶來 5–7°C 體感降溫：</strong>HVLS 永磁大吊扇以低轉速推進 1–3 m/s 的柔和立體氣流，加速皮膚汗液蒸發，讓人員即使在 30°C 環境下也能感到約 24–25°C 的舒適涼感。</li>
+            <li><strong>空調混搭省電 20–35%：</strong>若廠房原本已裝設空調，搭配 HVLS 讓冷氣均勻擴散，可將空調設定溫度調高 2–3°C，每調高 1°C 約可節省 6–8% 空調耗電。</li>
+            <li><strong>冬季除濕反潮同樣實用：</strong>梅雨季與冬季低速運轉能打破濕氣滯留，保護紙箱、電子料件與精密金屬製品不因結露受潮生鏽。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Calculator & ACH Reference -->
+    <section class="section-alt" id="calculator">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">AIRFLOW CALCULATOR</span>
+          <h2>廠房換氣量（CMH）互動試算器</h2>
+          <p>快速估算您的廠房所需總排風量，並直接帶入線上諮詢取得工程師精準配置圖。</p>
+        </div>
+
+        <div class="calc-wrapper" id="airflowCalc" data-reveal style="margin-bottom: 36px;">
+          <div class="calc-inputs">
+            <h3>輸入空間尺寸與場域類型</h3>
+            <p>計算公式：總需求風量 Q (CMH) ＝ 長 × 寬 × 樓高 × 每小時換氣次數 N。</p>
+
+            <div class="calc-field-grid">
+              <div class="form-group">
+                <label for="calcLength">空間長度 (公尺)</label>
+                <input type="number" id="calcLength" value="40" min="5" max="300" step="1" />
+              </div>
+              <div class="form-group">
+                <label for="calcWidth">空間寬度 (公尺)</label>
+                <input type="number" id="calcWidth" value="25" min="5" max="300" step="1" />
+              </div>
+              <div class="form-group">
+                <label for="calcHeight">屋簷樓高 (公尺)</label>
+                <input type="number" id="calcHeight" value="8" min="3" max="30" step="0.5" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="calcType">場域類型與熱源負荷</label>
+              <select id="calcType">
+                <option value="20">倉儲物流 / 挑高貨倉（建議換氣 15–20 次/時）</option>
+                <option value="30" selected>一般製造加工工廠（建議換氣 25–35 次/時）</option>
+                <option value="45">高熱 / 射出 / 焊接油煙車間（建議換氣 40–60 次/時）</option>
+                <option value="35">溫室農業 / 畜牧禽舍（建議換氣 30–45 次/時）</option>
+                <option value="18">半開放場館 / 商業活動空間（建議換氣 15–20 次/時）</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div>
+              <div class="calc-results-head">
+                <strong>工程試算結果</strong>
+                <span>Q = V × N</span>
+              </div>
+              <div class="calc-kpi-grid" style="margin-top: 18px;">
+                <div class="calc-kpi highlight">
+                  <label>建議每小時總換氣量 (CMH)</label>
+                  <strong id="resCmh">240,000 CMH</strong>
+                </div>
+                <div class="calc-kpi">
+                  <label>空間總體積</label>
+                  <strong id="resVolume">8,000 m³</strong>
+                </div>
+                <div class="calc-kpi">
+                  <label>負壓排風機參考台數</label>
+                  <strong id="resExhaust">6 台（54" 級參考）</strong>
+                </div>
+                <div class="calc-kpi" style="grid-column: 1 / -1;">
+                  <label>HVLS 工業大吊扇參考配置</label>
+                  <strong id="resHvls">1 台（7.3m 級）</strong>
+                </div>
+              </div>
+            </div>
+            <div>
+              <a href="contact.html" id="calcQuoteLink" class="btn btn-warm" style="width: 100%;">帶入此試算條件，取得專案建議 →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrap" data-reveal>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>空間 / 產業類型</th>
+                <th>建議每小時換氣次數 (ACH)</th>
+                <th>主要熱源與痛點</th>
+                <th>建議核心設備搭配</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>物流倉儲 / 貨運轉運站</strong></td>
+                <td class="tabular">15 – 20 次/小時</td>
+                <td>屋頂日曬積熱、氣流停滯、地面反潮</td>
+                <td>HVLS 永磁大吊扇 ＋ 屋頂排熱</td>
+              </tr>
+              <tr>
+                <td><strong>一般組裝 / 包裝加工廠</strong></td>
+                <td class="tabular">25 – 35 次/小時</td>
+                <td>人員密集、中度機台發熱與悶熱</td>
+                <td>負壓排風機 ＋ 環保冷風機 / HVLS</td>
+              </tr>
+              <tr>
+                <td><strong>射出 / 壓鑄 / 焊接高熱車間</strong></td>
+                <td class="tabular">40 – 60 次/小時</td>
+                <td>高溫輻射熱、油煙粉塵與異味聚集</td>
+                <td>FRP 負壓喇叭扇 ＋ 水簾牆 ＋ 局部集煙風管</td>
+              </tr>
+              <tr>
+                <td><strong>溫室農業 / 畜牧禽舍</strong></td>
+                <td class="tabular">30 – 50 次/小時</td>
+                <td>夏季熱緊迫、氨氣與高溫高濕管理</td>
+                <td>FRP 耐酸鹼喇叭扇 ＋ 濕簾牆 ＋ 溫濕度環控</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <div class="container" style="max-width: 900px;">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">FAQ</span>
+          <h2>常見問題解答</h2>
+          <p>整理客戶在規劃整廠通風與節能降溫時最常關心的實務問題。</p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item open">
+            <button type="button" class="faq-q">廠房樓高有限或上方有天車，還能安裝 HVLS 工業大吊扇嗎？</button>
+            <div class="faq-a">一般建議安裝淨高需達 4.5 公尺以上。若廠區內設有天車或低矮管線，我們會在現場勘查時精準量測安全間隙；若空間高度不足，則可改採壁掛式循環扇、負壓排風或環保冷風機送風方案，依然能達成良好降溫效果。</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q">使用水簾降溫或環保冷風機，會不會讓廠房變得很潮濕、影響精密機台？</button>
+            <div class="faq-a">只要進排氣設計正確，蒸發降溫系統會持續將空氣置換排出室外，不會在室內產生積水或結露。針對對濕度特別敏感的電子、半導體或紙品廠區，我們建議搭配智能溫濕度聯動控制箱設定濕度上限，或改採「HVLS 大吊扇＋既有空調混搭」的乾式節能方案。</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q">施工期間需要停工嗎？大約需要幾天完工？</button>
+            <div class="faq-a">多數標準廠房通風工程可安排於假日或分區施作，將對產線運作的影響降至最低。視設備台數與配電風管複雜度，一般小型至中型廠房約 1–3 個工作天即可完成安裝與測試驗收。</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q">導入整廠通風與節能系統後，電費大概可以省下多少？</button>
+            <div class="faq-a">舉例來說，單台 7.3 公尺 HVLS 永磁大吊扇滿載功率僅約 1.5 kW（每小時約 1.5 度電），即可覆蓋約 1,000–1,200 m² 面積；相較傳統冷氣或數十台高耗電工業立扇，長期運轉電費通常可節省 30%–70%。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <div class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+                <path d="M12 9.8C12 6.2 14.4 3.5 17.2 4.2C19.2 4.7 19.6 7.5 17.5 9.2C16.2 10.2 14.3 10.7 13.8 11" />
+                <path d="M13.9 13.1C17 14.9 18.2 18.3 16.2 20.1C14.7 21.4 12.2 20.4 11.7 17.8C11.5 16.2 11.8 14.5 11.9 14.1" />
+                <path d="M10.1 13.1C7 14.9 3.6 14.2 3.2 11.5C2.9 9.5 5.1 7.9 7.6 8.8C9.1 9.4 10.1 10.5 10.3 10.9" />
+              </svg>
+            </div>
+            <div class="brand-text"><span class="brand-zh">恩左科技</span><span class="brand-en">ENZO AIR</span></div>
+          </a>
+          <p class="footer-desc">專業的規劃 ＋ 正確的設備 ＝ 有感的整廠降溫解決方案。專注於工業廠房、科技廠區、挑高倉儲、溫室農業與畜牧場域之整廠通風節能整合。</p>
+        </div>
+        <div>
+          <h4>產品中心</h4>
+          <ul>
+            <li><a href="product-hvls.html">HVLS 永磁工業大吊扇</a></li>
+            <li><a href="product-exhaust.html">負壓排風機 / FRP 喇叭扇</a></li>
+            <li><a href="product-exhaust.html#roof-series">屋頂抽風機與風管工程</a></li>
+            <li><a href="product-cooling.html">環保冷風機與水簾系統</a></li>
+            <li><a href="product-cooling.html#control-series">智能溫濕度聯動環控</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>網站導覽</h4>
+          <ul>
+            <li><a href="about.html">關於恩左科技</a></li>
+            <li><a href="solutions.html">整廠解決方案</a></li>
+            <li><a href="products.html">產品總覽與選型</a></li>
+            <li><a href="tech.html">技術資訊與換氣試算</a></li>
+            <li><a href="contact.html">免費評估 / 聯絡我們</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>聯絡資訊</h4>
+          <ul>
+            <li>信箱：<a href="mailto:sales@enzo.com.tw" data-config-mailto data-config="email">sales@enzo.com.tw</a></li>
+            <li>電話：<span data-config="phone">（待補上聯絡電話）</span></li>
+            <li>LINE：<span data-config="lineId">（待補上官方 LINE ID）</span></li>
+            <li>地址：<span data-config="address">（待補上台灣服務據點地址）</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-config="copyrightYear">2026</span> 恩左科技 ENZO AIR. All rights reserved.</span>
+        <span>工業通風・負壓排熱・HVLS 大吊扇・節能降溫工程</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-dock" aria-label="快速聯絡工具列">
+    <a href="contact.html" class="dock-btn dock-btn-quote">免費評估</a>
+    <a href="contact.html#contact-info" class="dock-btn dock-btn-line" data-config-line-link>LINE 諮詢</a>
+    <button type="button" class="dock-btn dock-btn-top" id="backToTop" aria-label="回到頁首">↑ 頂部</button>
+  </div>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
