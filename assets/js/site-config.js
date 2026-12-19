@@ -1,6 +1,6 @@
 /**
  * enzoair — 全站聯絡資訊與表單集中設定檔
- * 之後只要修改此檔案中的電話、LINE、地址或信箱，全站所有頁面都會自動同步更新。
+ * 之後只要修改此檔案中的電話、地址或信箱，全站所有頁面都會自動同步更新。
  */
 window.ENZO_CONFIG = {
   brandName: 'enzoair',
@@ -10,8 +10,6 @@ window.ENZO_CONFIG = {
   email: 'sales@enzo.com.tw',
   phone: '04-2253-5655',
   phoneHref: 'tel:+886-4-2253-5655',
-  lineId: '（待補上官方 LINE ID）',
-  lineUrl: '', // 填入 LINE 官方帳號連結，例如 'https://line.me/ti/p/@yourid'
   address: '407-台中市西屯區市政北二路282號21F',
   serviceArea: '全台到廠勘查規劃・專案技術支援',
   serviceHours: '週一至週五 08:30 – 17:30',

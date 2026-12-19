@@ -32,16 +32,6 @@
       }
     });
 
-    document.querySelectorAll('[data-config-line-link]').forEach(function (el) {
-      if (cfg.lineUrl) {
-        el.setAttribute('href', cfg.lineUrl);
-        el.setAttribute('target', '_blank');
-        el.setAttribute('rel', 'noopener');
-      } else {
-        el.setAttribute('href', 'contact.html#contact-info');
-      }
-    });
-
     document.querySelectorAll('input[name="access_key"]').forEach(function (input) {
       if (cfg.web3formsKey) input.value = cfg.web3formsKey;
     });
